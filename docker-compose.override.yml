@@ -2,4 +2,9 @@ services:
   app:
     volumes:
       - .:/usr/local/src
+###> doctrine/doctrine-bundle ###
+  database:
+    ports:
+      - "5432"
+###< doctrine/doctrine-bundle ###
     
